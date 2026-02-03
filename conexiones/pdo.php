@@ -9,7 +9,7 @@ function pdo_conn(): PDO
     $host = '127.0.0.1';
     $db   = 'sistema';
     $user = 'sistema_user';
-    $pass = 'TU_CLAVE_AQUI';
+    $pass = 'CmGr1980';
 
     $dsn = "mysql:host={$host};dbname={$db};charset=utf8mb4";
     $opt = [
