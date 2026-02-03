@@ -1,0 +1,6 @@
+mensajeria/mensajes.php
+.env
+.env.*
+*.sql
+*.zip
+*.log
